@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&family=Noto+Sans:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Hanken Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-yellow: #FFCC00;
+  --color-deep-black: #000000;
+  --color-surface-gray: #1A1A1A;
+  --color-surface-container-lowest: #0e0e0e;
+  --color-surface-container-low: #1b1b1b;
+  --color-surface-container: #1f1f1f;
+  --color-surface-container-high: #2a2a2a;
+  --color-surface-container-highest: #353535;
+
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom styles for our physical/geometric explorer portal */
+.ng-border {
+  border: 4px solid #FFCC00;
+}
+
+.ng-border-sm {
+  border: 2px solid #FFCC00;
+}
+
+.text-overlay-gradient {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.5) 40%, rgba(0, 0, 0, 0) 100%);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+body {
+  background-color: #0c0c0c;
+  color: #e2e2e2;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom viewports & cinematic frames */
+.viewfinder-corner-tl {
+  border-top: 3px solid #FFCC00;
+  border-left: 3px solid #FFCC00;
+}
+.viewfinder-corner-tr {
+  border-top: 3px solid #FFCC00;
+  border-right: 3px solid #FFCC00;
+}
+.viewfinder-corner-bl {
+  border-bottom: 3px solid #FFCC00;
+  border-left: 3px solid #FFCC00;
+}
+.viewfinder-corner-br {
+  border-bottom: 3px solid #FFCC00;
+  border-right: 3px solid #FFCC00;
+}
+

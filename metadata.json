@@ -1,0 +1,6 @@
+{
+  "name": "National Geographic Explorer",
+  "description": "An immersive digital portal celebrating exploration, science, photography, and the environment with high-contrast cinematic layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
